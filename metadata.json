@@ -1,0 +1,6 @@
+{
+  "name": "Outbreak Protocol: Containment",
+  "description": "Game chiến thuật phòng thủ đại dịch zombie góc nhìn từ trên xuống trên bản đồ thành phố thực tế với đồ họa chi tiết.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
